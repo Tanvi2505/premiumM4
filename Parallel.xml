@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+  <test thread-count="5" name="Test" parallel="classes">
+    <classes>
+      <class name="ParallelExceution.RedditTest"/>
+      <class name="ParallelExceution3.XTest"/>
+      <class name="ParallelExceution2.YouTubeTest"/>
+      <class name="ParallelExceution2.LinkedInTest"/>
+      <class name="ParallelExceution.AmazonTest"/>
+      <class name="ParallelExceution3.FacebookTest"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite">
+<parameter name="url" value="https://demowebshop.tricentis.com/"></parameter>
+<parameter name="username" value="tanvisuryawanshi2505@gmail.com"></parameter>
+<parameter name="password" value="Tanvi@2505"></parameter>
+  <test thread-count="5" name="Test">
+  <classes>
+  <class name="Practice.XML"></class>
+  </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
